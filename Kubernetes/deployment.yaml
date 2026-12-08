@@ -5,7 +5,7 @@ metadata:
   labels:
     app: zomato
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: zomato
@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: zomato
-        image: kastrov/zomato:latest
+        image: dps9760/zomato:latest
         ports:
         - containerPort: 3000
